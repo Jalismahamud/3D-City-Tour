@@ -1,0 +1,6 @@
+{
+  "name": "Meridian 3D City Tours",
+  "description": "Interactive photorealistic 3D city tours across San Francisco, Tokyo, Paris, Rome, and Singapore with custom camera fly-to controls, smart 3D markers, and live Places UI Kit details.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,139 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Outfit", system-ui, -apple-system, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  color-scheme: dark;
+  --surface-obsidian: rgba(10, 12, 16, 0.78);
+  --surface-elevated: rgba(18, 22, 29, 0.86);
+  --border-hairline: rgba(255, 255, 255, 0.11);
+  --accent-amber: #e5a93c;
+  --accent-amber-soft: rgba(229, 169, 60, 0.18);
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  font-family: var(--font-sans);
+  background-color: #090b0f;
+}
+
+gmp-map-3d {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* Harmonize Google Places UI Kit elements with the dark spatial HUD */
+gmp-place-details-compact,
+gmp-place-details,
+gmp-place-autocomplete {
+  color-scheme: dark;
+  font-family: var(--font-sans);
+  --gmp-mat-color-surface: #12161d;
+  --gmp-mat-color-on-surface: #f4f5f7;
+  --gmp-mat-color-on-surface-variant: #a6b0bf;
+  --gmp-mat-color-primary: #e5a93c;
+  --gmp-mat-color-outline-decorative: rgba(255, 255, 255, 0.12);
+  --gmp-mat-font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+}
+
+gmp-place-autocomplete {
+  width: 100%;
+  background-color: #12161d;
+  border-radius: 0.75rem;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+/* Sleek custom range sliders for camera rig controls */
+input[type="range"].camera-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 3px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.18);
+  outline: none;
+  cursor: pointer;
+}
+
+input[type="range"].camera-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 999px;
+  background: #e5a93c;
+  border: 2px solid #090b0f;
+  box-shadow: 0 0 0 1px rgba(229, 169, 60, 0.45);
+  transition: transform 150ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+input[type="range"].camera-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.18);
+}
+
+input[type="range"].camera-slider::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border-radius: 999px;
+  background: #e5a93c;
+  border: 2px solid #090b0f;
+  box-shadow: 0 0 0 1px rgba(229, 169, 60, 0.45);
+}
+
+input[type="range"].camera-slider:focus-visible {
+  box-shadow: 0 0 0 2px rgba(229, 169, 60, 0.5);
+}
+
+/* Minimal translucent scrollbars */
+.hud-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.2) transparent;
+}
+
+.hud-scroll::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+.hud-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.hud-scroll::-webkit-scrollbar-thumb {
+  background-color: rgba(255, 255, 255, 0.18);
+  border-radius: 999px;
+}
+
+/* Subtle Ken Burns breathing effect for photographic fallback when WebGL2 is unavailable */
+@keyframes orbit-pan {
+  0% {
+    transform: scale(1.06) translate3d(-1.5%, -0.5%, 0);
+  }
+  50% {
+    transform: scale(1.11) translate3d(1.5%, 0.8%, 0);
+  }
+  100% {
+    transform: scale(1.06) translate3d(-1.5%, -0.5%, 0);
+  }
+}
+
+.animate-orbit-pan {
+  animation: orbit-pan 26s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-orbit-pan {
+    animation: none;
+  }
+}
