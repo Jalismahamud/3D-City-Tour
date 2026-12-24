@@ -1,4 +1,12 @@
 import type { CameraRig, CityId, CityTour, LandmarkStop } from '../types/tour';
+const hero_dhaka = 'https://cdn.jsdelivr.net/gh/Jalismahamud/3D-City-Tour@main/src/assets/images/district_dhaka_1798105016728.jpg';
+const hero_chattogram = 'https://cdn.jsdelivr.net/gh/Jalismahamud/3D-City-Tour@main/src/assets/images/division_chattogram_1798107470352.jpg';
+const hero_sylhet = 'https://cdn.jsdelivr.net/gh/Jalismahamud/3D-City-Tour@main/src/assets/images/division_sylhet_1798107470557.jpg';
+const hero_rajshahi = 'https://cdn.jsdelivr.net/gh/Jalismahamud/3D-City-Tour@main/src/assets/images/division_rajshahi_1798107470699.jpg';
+const hero_khulna = 'https://cdn.jsdelivr.net/gh/Jalismahamud/3D-City-Tour@main/src/assets/images/division_khulna_1798107471888.jpg';
+const hero_barishal = 'https://cdn.jsdelivr.net/gh/Jalismahamud/3D-City-Tour@main/src/assets/images/division_barishal_1798107469006.jpg';
+const hero_rangpur = 'https://cdn.jsdelivr.net/gh/Jalismahamud/3D-City-Tour@main/src/assets/images/division_rangpur_1798107472781.jpg';
+const hero_mymensingh = 'https://cdn.jsdelivr.net/gh/Jalismahamud/3D-City-Tour@main/src/assets/images/division_mymensingh_1798107473211.jpg';
 
 interface StopSeed {
   id: string;
@@ -72,7 +80,7 @@ export const CITY_TOURS: CityTour[] = [
     regionLabel: 'Dhaka Division',
     tagline:
       'Modernist concrete geometry, Mughal riverfront citadels, ancient archaeological towns, and lush haors across all 13 Dhaka Division districts.',
-    heroImage: '/src/assets/images/district_dhaka_1798105016728.jpg',
+    heroImage: hero_dhaka,
     stops: buildStops([
       {
         id: 'dhaka-parliament',
@@ -288,7 +296,7 @@ export const CITY_TOURS: CityTour[] = [
     regionLabel: 'Chattogram Division',
     tagline:
       'Sweeping Bay of Bengal coastlines, coral islands, mist-draped Hill Tracts, and ancient Mainamati ruins across all 11 districts.',
-    heroImage: '/src/assets/images/division_chattogram_1798107470352.jpg',
+    heroImage: hero_chattogram,
     stops: buildStops([
       {
         id: 'ctg-coxs-bazar',
@@ -449,7 +457,7 @@ export const CITY_TOURS: CityTour[] = [
     regionLabel: 'Sylhet Division',
     tagline:
       'Emerald terraced tea hills, freshwater swamp forests, vast Tanguar wetlands, and crystal foothill rivers across all 4 districts.',
-    heroImage: '/src/assets/images/division_sylhet_1798107470557.jpg',
+    heroImage: hero_sylhet,
     stops: buildStops([
       {
         id: 'syl-ratargul',
@@ -539,7 +547,7 @@ export const CITY_TOURS: CityTour[] = [
     regionLabel: 'Rajshahi Division',
     tagline:
       'UNESCO Pala terracotta monasteries, ancient Mahasthangarh ramparts, temple towns, and grand Padma bridges across all 8 districts.',
-    heroImage: '/src/assets/images/division_rajshahi_1798107470699.jpg',
+    heroImage: hero_rajshahi,
     stops: buildStops([
       {
         id: 'raj-paharpur',
@@ -659,7 +667,7 @@ export const CITY_TOURS: CityTour[] = [
     regionLabel: 'Khulna Division',
     tagline:
       'Tidal emerald labyrinths of the Sundarbans, UNESCO Sultanate mosques, poetic estates, and historic shrines across all 10 districts.',
-    heroImage: '/src/assets/images/division_khulna_1798107471888.jpg',
+    heroImage: hero_khulna,
     stops: buildStops([
       {
         id: 'khu-sundarbans',
@@ -799,7 +807,7 @@ export const CITY_TOURS: CityTour[] = [
     regionLabel: 'Barishal Division',
     tagline:
       'Panoramic Kuakata beaches, lush delta waterways, floating markets, and serene coastal islands across all 6 Barishal Division districts.',
-    heroImage: '/src/assets/images/division_barishal_1798107469006.jpg',
+    heroImage: hero_barishal,
     stops: buildStops([
       {
         id: 'bar-kuakata',
@@ -888,7 +896,7 @@ export const CITY_TOURS: CityTour[] = [
     regionLabel: 'Rangpur Division',
     tagline:
       'Ornate terracotta temples, stately royal palaces, vast Teesta barrages, and lush northern tea plains across all 8 districts.',
-    heroImage: '/src/assets/images/division_rangpur_1798107472781.jpg',
+    heroImage: hero_rangpur,
     stops: buildStops([
       {
         id: 'rng-kantajew',
@@ -1007,7 +1015,7 @@ export const CITY_TOURS: CityTour[] = [
     regionLabel: 'Mymensingh Division',
     tagline:
       'Turquoise clay-hill lakes of Birishiri, stately riverfront residences, art museums, and Garo Hills vistas across all 4 districts.',
-    heroImage: '/src/assets/images/division_mymensingh_1798107473211.jpg',
+    heroImage: hero_mymensingh,
     stops: buildStops([
       {
         id: 'mym-birishiri',
